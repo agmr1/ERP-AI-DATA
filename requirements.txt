@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pandas
+scikit-learn
+plotly
+jinja2
+python-multipart

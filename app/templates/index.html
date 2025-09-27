@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Product</h2>
+<form method="post" action="/product">
+    <input name="name" placeholder="Product Name" required>
+    <input type="number" name="stock" placeholder="Current Stock" required>
+    <button type="submit">Add Product</button>
+</form>
+
+<h2>Add Sale</h2>
+<form method="post" action="/sale">
+    <input type="number" name="product_id" placeholder="Product ID" required>
+    <input type="number" name="quantity" placeholder="Quantity Sold" required>
+    <button type="submit">Add Sale</button>
+</form>
+
+<a href="/dashboard">View Dashboard</a>
+{% endblock %}
